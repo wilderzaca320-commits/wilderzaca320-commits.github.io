@@ -19,7 +19,12 @@ const capabilities = [
   {
     number: "02",
     title: "Integrantes del equipo",
-    copy: <>Nuestro equipo lo forman Eron, Elías, Gustavo, Lina, Ronald, Grable, Samuel y Paola.</>,
+    copy: (
+      <>
+        Nuestro equipo lo forman Cristian Zaca · Franz Elias · Gustavo Lima · Ronald Gabriel ·
+        Samuel Padilla.
+      </>
+    ),
   },
   {
     number: "03",
